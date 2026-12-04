@@ -1,0 +1,27 @@
+{
+  "enabledPlugins": {
+    "paid-ads@ai-marketing-hub-claude-ads": true,
+    "insightfulpipe-meta-ads@insightfulpipe-meta-ads": true,
+    "marketing-skills@marketingskills": true
+  },
+  "extraKnownMarketplaces": {
+    "ai-marketing-hub-claude-ads": {
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-ads"
+      }
+    },
+    "insightfulpipe-meta-ads": {
+      "source": {
+        "source": "github",
+        "repo": "Insightful-Pipe/meta-ads-skills"
+      }
+    },
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
+    }
+  }
+}
